@@ -1,0 +1,19 @@
+[project]
+name = "starrocks-mcp-server"
+version = "1.0.0"
+description = "MCP server for StarRocks database access"
+authors = [
+    {name = "Developer", email = "developer@example.com"}
+]
+dependencies = [
+    "mcp>=1.0.0",
+    "mysql-connector-python>=8.0.0",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0"
+]
+
+[build-system]
+requires = ["setuptools", "wheel"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
